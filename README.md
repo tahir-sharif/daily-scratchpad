@@ -2,7 +2,7 @@
 
 A tiny, zero-setup **digital whiteboard for your working memory** — a place to dump today's noise (tasks, pings, stray thoughts, blockers) so your brain doesn't have to hold it. Wipe it clean at the end of the day and start fresh tomorrow.
 
-No login. No backend. No tracking. Nothing is saved anywhere — it only lives in the open browser tab, by design.
+No login. No backend. No tracking. Everything stays in your browser's local storage, by design — until you hit wipe.
 
 ## Why
 
@@ -14,6 +14,7 @@ Constant context-switching between deep work and interrupts (Slack, tickets, sta
 - **Queue** — pings/replies you owe but haven't handled yet
 - **Parking lot** — random thoughts or worries — dump them here and let them go
 - **Blocked on** — things you're waiting on from someone else
+- **Links** — urls worth keeping around for the day
 - **Wipe board** button — clears everything with a confirmation, so nothing carries into tomorrow
 
 ## Usage

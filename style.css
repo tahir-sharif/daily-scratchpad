@@ -87,6 +87,17 @@ h1 {
   line-height: 1.5;
 }
 
+.github-link {
+  display: inline-flex;
+  color: var(--marker-black);
+  opacity: 0.5;
+  margin-bottom: 4px;
+  transition: opacity 0.15s ease;
+}
+.github-link:hover {
+  opacity: 1;
+}
+
 .board {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -117,6 +128,10 @@ h1 {
 }
 .cell.blocked {
   --accent: var(--marker-red);
+}
+.cell.links {
+  --accent: #147a7a;
+  grid-column: 1 / -1;
 }
 
 label {

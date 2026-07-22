@@ -1,4 +1,4 @@
-const ids = ["now", "queue", "parking", "blocked"];
+const ids = ["now", "queue", "parking", "blocked", "links"];
 
 const STORAGE_KEY = "daily-standup-board";
 
